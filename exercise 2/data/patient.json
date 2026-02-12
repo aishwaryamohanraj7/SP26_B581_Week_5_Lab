@@ -1,0 +1,26 @@
+{
+  "patient_id": "P-0001",
+  "name": "Jane Doe",
+  "age": 42,
+  "conditions": [
+    "hypertension",
+    "seasonal allergies"
+  ],
+  "is_active": true,
+  "appointments": [
+    {
+      "date": "2025-10-01",
+      "department": "Cardiology",
+      "provider": "Dr. Smith"
+    },
+    {
+      "date": "2025-11-15",
+      "department": "Allergy",
+      "provider": "Dr. Patel"
+    }
+  ],
+  "contact": {
+    "phone": "555-0101",
+    "email": "jane.doe@example.com"
+  }
+}
